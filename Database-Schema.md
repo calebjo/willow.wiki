@@ -84,7 +84,9 @@
 | `property_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `saver_id` references `users`
 * index on `saver_id`
+* `property_id` references `properties`
 * index on `property_id`
 
 ## `saved_searches`
@@ -95,5 +97,7 @@
 | `search_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `searcher_id` references `users`
 * index on `searcher_id`
+* `search_id` references `searches`
 * index on `search_id`
