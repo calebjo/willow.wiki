@@ -43,6 +43,9 @@
 | `description` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `address, unique: true`
+* `has_many views`
+* `has_many saves`
 
 ## `searches`
 | column name | data type | details |
