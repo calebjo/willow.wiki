@@ -44,7 +44,6 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * index on `address, unique: true`
-* `has_many views`
 * `has_many saves`
 
 ## `searches`
