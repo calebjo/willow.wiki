@@ -51,9 +51,13 @@
 | `saver_id` | string | not null, indexed, foreign key|
 | `property_id` | string | not null, indexed, foreign key|
 | `for_sale` | string | not null, indexed, foreign key|
-| `for_sale` | string | not null, indexed, foreign key|
-| `max_hoa` | string | not null, indexed, foreign key|
-| `max_hoa` | string | not null, indexed, foreign key|
+| `for_rent` | string | not null, indexed, foreign key|
+| `sold` | string | not null, indexed, foreign key|
+| `price_min` | string | not null, indexed, foreign key|
+| `price_max` | string | not null, indexed, foreign key|
+| `bedrooms` | string | not null, indexed, foreign key|
+| `bathrooms` | string | not null, indexed, foreign key|
+| `home_type` | string | not null, indexed, foreign key|
 | `max_hoa` | string | not null, indexed, foreign key|
 | `tours` | string | not null, indexed, foreign key|
 | `parking_spots` | string | not null, indexed, foreign key|
@@ -62,7 +66,6 @@
 | `year_built` | string | not null, indexed, foreign key|
 | `has_basement` | string | not null, indexed, foreign key|
 | `num_stories` | string | not null, indexed, foreign key|
-| `has_basement` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
