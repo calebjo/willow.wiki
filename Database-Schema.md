@@ -21,16 +21,16 @@
 ## `properties`
 | column name | data type | details |
 |---|---|---|
-| `id` |   |   |
-| `address` |   |   |
-| `price` |   |   |
-| `bedrooms` |   |   |
-| `bathrooms` |   |   |
-| `square_feet` |   |   |
-| `year_built` |   |   |
-| `longitude` |   |   |
-| `latitude` |   |   |
-| `for_sale` |   |   |
-| `for_rent` |   |   |
-| `created_at` |   |   |
-| `updated_at` |   |   |
+| `id` | integer | not null, primary key |
+| `address` | string | not null, indexed, unique |
+| `price` | integer | not null |
+| `bedrooms` | integer |   |
+| `bathrooms` | integer |   |
+| `square_feet` | integer |  |
+| `year_built` | integer |  |
+| `longitude` | float | not null |
+| `latitude` | float | not null |
+| `for_sale` | boolean | not null |
+| `for_rent` | boolean | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
