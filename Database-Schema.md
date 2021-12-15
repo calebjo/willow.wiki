@@ -50,6 +50,19 @@
 | `id` | integer | not null, primary key |
 | `saver_id` | string | not null, indexed, foreign key|
 | `property_id` | string | not null, indexed, foreign key|
+| `for_sale` | string | not null, indexed, foreign key|
+| `for_sale` | string | not null, indexed, foreign key|
+| `max_hoa` | string | not null, indexed, foreign key|
+| `max_hoa` | string | not null, indexed, foreign key|
+| `max_hoa` | string | not null, indexed, foreign key|
+| `tours` | string | not null, indexed, foreign key|
+| `parking_spots` | string | not null, indexed, foreign key|
+| `square_feet` | string | not null, indexed, foreign key|
+| `lot_size` | string | not null, indexed, foreign key|
+| `year_built` | string | not null, indexed, foreign key|
+| `has_basement` | string | not null, indexed, foreign key|
+| `num_stories` | string | not null, indexed, foreign key|
+| `has_basement` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
