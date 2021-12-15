@@ -30,9 +30,13 @@
 | `square_feet` | integer | not null |
 | `lot_size` | float | not null |
 | `year_built` | integer | not null |
-| `year_built` | integer | not null |
-| `year_built` | integer | not null |
-| `year_built` | integer | not null |
+| `type` | string | not null |
+| `has_basement` | integer | not null |
+| `num_stories` | integer | not null |
+| `parking_spots` | integer | not null |
+| `heating` | integer | not null |
+| `cooling` | integer | not null |
+| `hoa` | integer | not null |
 | `for_sale` | boolean | not null |
 | `for_rent` | boolean | not null |
 | `agent_listing` | boolean | not null |
