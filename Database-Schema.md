@@ -43,6 +43,7 @@
 | `description` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `poster_id`
 * index on `address, unique: true`
 * `has_many saves`
 
