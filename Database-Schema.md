@@ -36,11 +36,29 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
+## `searches`
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `saver_id` | string | not null, indexed, foreign key|
+| `property_id` | string | not null, indexed, foreign key|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
 ## `saved_homes`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
 | `saver_id` | string | not null, indexed, foreign key|
 | `property_id` | string | not null, indexed, foreign key|
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+## `saved_searches`
+| column name | data type | details |
+|---|---|---|
+| `id` | integer | not null, primary key |
+| `searcher_id` | string | not null, indexed, foreign key|
+| `search_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
