@@ -8,7 +8,7 @@
 | email | string | not null, indexed, unique |
 | name | string | not null, indexed |
 | screen_name | string | not null, indexed, unique |
-| password_digest |   |   |
-| session_token |   |   |
-| created_at |   |   |
-| updated_at |   |   |
+| password_digest | string | not null |
+| session_token | string | not null, indexed, unique |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
