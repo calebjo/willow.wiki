@@ -22,7 +22,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
+| `poster_id` | integer | not null, indexed, foreign key |
 | `address` | string | not null, indexed, unique |
 | `price` | integer | not null |
 | `bedrooms` | integer | not null |
@@ -40,7 +40,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign key|
+| `saver_id` | string | not null, indexed, foreign key|
 | `property_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
