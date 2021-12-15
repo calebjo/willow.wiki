@@ -1,6 +1,6 @@
 # Database Schema
 
-`users`
+## `users`
 
 |   |   |   |
 |---|---|---|
