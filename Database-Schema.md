@@ -15,3 +15,5 @@
 * index on `screen_name, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_many saved_homes`
+* `has_many saved_searches`
