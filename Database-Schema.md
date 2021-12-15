@@ -70,6 +70,8 @@
 | `num_stories` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `saver_id`
+* index on `property_id`
 
 ## `saved_homes`
 | column name | data type | details |
@@ -79,6 +81,8 @@
 | `property_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `saver_id`
+* index on `property_id`
 
 ## `saved_searches`
 | column name | data type | details |
@@ -88,3 +92,5 @@
 | `search_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* index on `searcher_id`
+* index on `search_id`
