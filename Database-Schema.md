@@ -43,6 +43,7 @@
 | `description` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `poster_id` references `users`
 * index on `poster_id`
 * index on `address, unique: true`
 * `has_many saves`
@@ -70,7 +71,9 @@
 | `num_stories` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+* `saver_id` references `users`
 * index on `saver_id`
+* `property_id` references `properties`
 * index on `property_id`
 
 ## `saved_homes`
