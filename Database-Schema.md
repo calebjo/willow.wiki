@@ -34,6 +34,7 @@
 | `latitude` | float | not null |
 | `for_sale` | boolean | not null |
 | `for_rent` | boolean | not null |
+| `agent_listing` | boolean | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
