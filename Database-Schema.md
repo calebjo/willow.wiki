@@ -17,3 +17,19 @@
 * index on `session_token, unique: true`
 * `has_many saved_homes`
 * `has_many saved_searches`
+
+## `properties`
+|   |   |   |
+|---|---|---|
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
