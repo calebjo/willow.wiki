@@ -48,24 +48,23 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `saver_id` | string | not null, indexed, foreign key|
-| `property_id` | string | not null, indexed, foreign key|
-| `for_sale` | string | not null, indexed, foreign key|
-| `for_rent` | string | not null, indexed, foreign key|
-| `sold` | string | not null, indexed, foreign key|
-| `price_min` | string | not null, indexed, foreign key|
-| `price_max` | string | not null, indexed, foreign key|
-| `bedrooms` | string | not null, indexed, foreign key|
-| `bathrooms` | string | not null, indexed, foreign key|
-| `home_type` | string | not null, indexed, foreign key|
-| `max_hoa` | string | not null, indexed, foreign key|
-| `tours` | string | not null, indexed, foreign key|
-| `parking_spots` | string | not null, indexed, foreign key|
-| `square_feet` | string | not null, indexed, foreign key|
-| `lot_size` | string | not null, indexed, foreign key|
-| `year_built` | string | not null, indexed, foreign key|
-| `has_basement` | string | not null, indexed, foreign key|
-| `num_stories` | string | not null, indexed, foreign key|
+| `saver_id` | string | not null, indexed, foreign_key |
+| `property_id` | string | not null, indexed, foreign_key |
+| `for_sale` | boolean | not null |
+| `for_rent` | boolean | not null |
+| `sold` | boolean | not null |
+| `price_min` | integer | not null |
+| `price_max` | integer | not null |
+| `bedrooms` | integer | not null |
+| `bathrooms` | integer | not null |
+| `home_type` | string | not null |
+| `max_hoa` | integer | not null |
+| `parking_spots` | integer | not null |
+| `square_feet` | integer | not null |
+| `lot_size` | integer | not null |
+| `year_built` | integer | not null |
+| `has_basement` | boolean | not null |
+| `num_stories` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
