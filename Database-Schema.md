@@ -21,16 +21,16 @@
 ## `properties`
 | column name | data type | details |
 |---|---|---|
-| id |   |   |
-| address |   |   |
-| price |   |   |
-| bedrooms |   |   |
-| bathrooms |   |   |
-| square_feet |   |   |
-| year_built |   |   |
-| longitude |   |   |
-| latitude |   |   |
-| for_sale |   |   |
-| for_rent |   |   |
-| created_at |   |   |
-| updated_at |   |   |
+| `id` |   |   |
+| `address` |   |   |
+| `price` |   |   |
+| `bedrooms` |   |   |
+| `bathrooms` |   |   |
+| `square_feet` |   |   |
+| `year_built` |   |   |
+| `longitude` |   |   |
+| `latitude` |   |   |
+| `for_sale` |   |   |
+| `for_rent` |   |   |
+| `created_at` |   |   |
+| `updated_at` |   |   |
