@@ -25,10 +25,11 @@
 | `user_id` | integer | not null |
 | `address` | string | not null, indexed, unique |
 | `price` | integer | not null |
-| `bedrooms` | integer |   |
-| `bathrooms` | integer |   |
-| `square_feet` | integer |  |
-| `year_built` | integer |  |
+| `bedrooms` | integer | not null |
+| `bathrooms` | integer | not null |
+| `square_feet` | integer | not null |
+| `lot_acres` | float | not null |
+| `year_built` | integer | not null |
 | `longitude` | float | not null |
 | `latitude` | float | not null |
 | `for_sale` | boolean | not null |
