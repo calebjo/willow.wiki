@@ -3,9 +3,15 @@
 Willow is a clone of Zillow -- a website where users can view a map with different property listings, both for rent and for sale. Users can also view information about each property and save properties to their profile for later.
 
 1. Heroku website hosting (12/30) 0.5 days
+
 2. User Authentication/Splash Page (1/1) 2 days
-3. Maps API integration (Full Map Page) (1/3) 2 days
+
+3. Maps API integration (1/3) 2 days
+
 4. Property Listings Pages (1/5) 2 days
+
 5. User Profile/Account Pages (1/7) 2 days
-6. User Authentication/Splash Page (1/9) 2 days
-7. User Authentication/Splash Page (1/11) 2 days
+
+6. Saved Homes/Saved Searches (1/9) 2 days
+
+7. Improved Search Functionality (1/11) 2 days
