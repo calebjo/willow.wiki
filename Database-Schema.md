@@ -28,7 +28,10 @@
 | `bedrooms` | integer | not null |
 | `bathrooms` | integer | not null |
 | `square_feet` | integer | not null |
-| `lot_acres` | float | not null |
+| `lot_size` | float | not null |
+| `year_built` | integer | not null |
+| `year_built` | integer | not null |
+| `year_built` | integer | not null |
 | `year_built` | integer | not null |
 | `for_sale` | boolean | not null |
 | `for_rent` | boolean | not null |
