@@ -19,7 +19,7 @@
 * `has_many saved_searches`
 
 ## `properties`
-|   |   |   |
+| column name | data type | details |
 |---|---|---|
 | id |   |   |
 | address |   |   |
