@@ -15,7 +15,7 @@ Willow is a clone of Zillow -- a website where users can view a map with differe
 ### 4. Property Listings Pages (1/6/22) _**3 days**_
 * Users should see various different properties as they traverse the map.
 * Each property should have many details (price, size, location, etc.).
-* Each property should be able to be clicked on to pop out into a larger modal-style window.
+* Each property should be able to be clicked to pop out into a larger modal-style window.
 ### 5. Saved Homes/Saved Searches (1/8/22) _**2 days**_
 * When viewing a property listing, a user should be able to save the home to their profile.
 * When making a detailed search, the details of the search should be automatically saved to a user's profile.
