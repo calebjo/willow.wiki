@@ -4,7 +4,7 @@ Willow is a clone of Zillow -- a website where users can view a map with differe
 
 ### 1. Heroku website hosting (12/30) **_0.5 days_**
 * Deploy on Heroku and be able to update site by pushing commits
-### 2. User Authentication/Splash Page (1/1) 2 days
+### 2. User Authentication/Splash Page (1/1) _**2 days**_
 
 ### 3. Maps API integration (1/3) **_2 days_**
 
