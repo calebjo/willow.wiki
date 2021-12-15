@@ -30,8 +30,6 @@
 | `square_feet` | integer | not null |
 | `lot_acres` | float | not null |
 | `year_built` | integer | not null |
-| `longitude` | float | not null |
-| `latitude` | float | not null |
 | `for_sale` | boolean | not null |
 | `for_rent` | boolean | not null |
 | `agent_listing` | boolean | not null |
