@@ -15,6 +15,7 @@
 * index on `screen_name, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+* `has_many uploaded_homes`
 * `has_many saved_homes`
 * `has_many saved_searches`
 
@@ -87,6 +88,7 @@
 * index on `user_id`
 * `property_id` references `properties`
 * index on `property_id`
+* index on `[:user_id, :property_id], unique: true`
 * `belongs_to user`
 * `belongs_to property`
 
@@ -102,5 +104,6 @@
 * index on `user_id`
 * `search_id` references `searches`
 * index on `search_id`
+* index on `[:user_id, :search_id], unique: true`
 * `belongs_to user`
 * `belongs_to search`
