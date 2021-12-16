@@ -12,6 +12,9 @@
 * `DELETE api/properties/:id` - delete a specific property
 
 ### `searches`
+* `GET /api/searches/` - returns a property's information for searches
+* `POST /api/searches` - create a property listing
+* `DELETE api/searches/:id` - delete a specific property
 
 ### `saved_homes`
 
