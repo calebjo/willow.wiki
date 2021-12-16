@@ -26,8 +26,8 @@
 * `DELETE api/searches/:id` - delete a specific property
 
 ### `saved_homes`
-* `POST /api/saved_homes` - saved a home
+* `POST /api/saved_homes` - save a home
 * `DELETE api/saved_homes/:id` - delete a saved home
 ### `saved_searches`
-* `POST /api/saved_searches` - saved a search
+* `POST /api/saved_searches` - save a search
 * `DELETE api/saved_searches/:id` - delete a saved search
