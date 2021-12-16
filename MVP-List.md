@@ -13,6 +13,7 @@ Willow is a clone of Zillow -- a website where users can view a map with differe
 * Users should see various different properties as they traverse the map.
 * Each property should have many details (price, size, location, etc.).
 * Each property should be able to be clicked to pop out into a larger modal-style window.
+* Property listings can be created by a user, then viewed, updated, and removed by their owner.
 ### 4. Maps API Integration (1/8/22) **_3 days_**
 * Implement the Google Maps API to allow users to see a map view and street views of various locations.
 * Set up the format of the map page to be filled with various property listings on the right panel.
