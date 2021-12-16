@@ -22,7 +22,7 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `poster_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | not null, indexed, foreign key |
 | `address` | string | not null, indexed, unique |
 | `price` | integer | not null |
 | `bedrooms` | integer | not null |
@@ -43,17 +43,17 @@
 | `description` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `poster_id` references `users`
-* index on `poster_id`
+* `user_id` references `users`
+* index on `user_id`
 * index on `address, unique: true`
 * `has_many saves`
+* `belongs_to user`
 
 ## `searches`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `saver_id` | string | not null, indexed, foreign_key |
-| `property_id` | string | not null, indexed, foreign_key |
+| `user_id` | string | not null, indexed, foreign_key |
 | `for_sale` | boolean | not null |
 | `for_rent` | boolean | not null |
 | `sold` | boolean | not null |
@@ -71,33 +71,36 @@
 | `num_stories` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `saver_id` references `users`
-* index on `saver_id`
-* `property_id` references `properties`
-* index on `property_id`
+* `user_id` references `users`
+* index on `user_id`
+* `belongs_to user`
 
 ## `saved_homes`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `saver_id` | string | not null, indexed, foreign key|
+| `user_id` | string | not null, indexed, foreign key|
 | `property_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `saver_id` references `users`
-* index on `saver_id`
+* `user_id` references `users`
+* index on `user_id`
 * `property_id` references `properties`
 * index on `property_id`
+* `belongs_to user`
+* `belongs_to property`
 
 ## `saved_searches`
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `searcher_id` | string | not null, indexed, foreign key|
+| `user_id` | string | not null, indexed, foreign key|
 | `search_id` | string | not null, indexed, foreign key|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* `searcher_id` references `users`
-* index on `searcher_id`
+* `user_id` references `users`
+* index on `user_id`
 * `search_id` references `searches`
 * index on `search_id`
+* `belongs_to user`
+* `belongs_to search`
