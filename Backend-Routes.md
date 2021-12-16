@@ -3,3 +3,10 @@
 ### `users`
 * `GET /api/users` - returns a user's information for searches/profile
 * `POST /api/users` - sign up a user
+
+### `properties`
+* `GET /api/properties` - returns properties
+* `GET /api/properties/:id` - returns a property's information for searches
+* `POST /api/properties` - create a property listing
+* `PATCH api/properties/:id` - edit a specific property
+* `DELETE api/properties/:id` - delete a specific property
