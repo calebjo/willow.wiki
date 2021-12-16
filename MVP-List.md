@@ -19,6 +19,7 @@ Willow is a clone of Zillow -- a website where users can view a map with differe
 ### 5. Saved Homes/Saved Searches (1/10/22) _**2 days**_
 * When viewing a property listing, a user should be able to save the home to their profile.
 * When making a detailed search, the details of the search should be automatically saved to a user's profile.
+* Both Saved Homes and Saved Searches can be created, viewed, and removed by their owner.
 ### 6. User Profile/Account Pages (1/12/22) _**2 days**_
 * Users should be able to edit their information and see information about themselves in their profile.
 * Users should also be able to edit account information like passwords and profile pictures.
