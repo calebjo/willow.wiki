@@ -10,3 +10,9 @@
 * `POST /api/properties` - create a property listing
 * `PATCH api/properties/:id` - edit a specific property
 * `DELETE api/properties/:id` - delete a specific property
+
+### `searches`
+
+### `saved_homes`
+
+### `saved_searches`
