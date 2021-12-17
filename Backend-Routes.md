@@ -11,6 +11,7 @@
 * `POST /api/users` - sign up a user
 
 ### `properties`
+* `GET /api/properties` - returns all properties (with restrictions if given)
 * `GET /api/properties/:id` - returns a property's information for searches
 * `POST /api/properties` - create a property listing
 * `PATCH /api/properties/:id` - edit a property
