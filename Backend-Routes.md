@@ -31,5 +31,5 @@
 * `DELETE /api/saved_searches/:id` - delete a saved search
 
 ### `session`
-* `POST /api/session` - log in
-* `DELETE /api/session` - log out
+* `POST /api/session` - new session (log in)
+* `DELETE /api/session` - delete session (log out)
