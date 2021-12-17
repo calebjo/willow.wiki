@@ -32,4 +32,4 @@
 
 ### `session`
 * `POST /api/session` - log in
-* `DELETE/api/session` - log out
+* `DELETE /api/session` - log out
