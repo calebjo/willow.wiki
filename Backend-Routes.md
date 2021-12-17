@@ -29,3 +29,7 @@
 ### `saved_searches`
 * `POST /api/saved_searches` - save a search
 * `DELETE /api/saved_searches/:id` - delete a saved search
+
+### `session`
+* `POST /api/session` - log in
+* `DELETE/api/session` - log out
