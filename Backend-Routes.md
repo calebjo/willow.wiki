@@ -6,10 +6,8 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/properties/:property_id/users` - returns a user's uploaded properties
-* `GET /api/saved_homes/:saved_home_id/users` - returns a user's saved homes
-* `GET /api/saved_searches/:saved_search_id/users` - returns a user's saved searches
 * `GET /api/users/:id` - returns a user's information for searches/profile
+* `PATCH /api/users/:id` - edit a user's account
 * `POST /api/users` - sign up a user
 
 ### `properties`
