@@ -23,10 +23,12 @@
 * `DELETE /api/searches/:id` - delete a search
 
 ### `saved_homes`
+* `GET /api/saved_homes/:id` - returns a specific saved home
 * `POST /api/saved_homes` - save a home
 * `DELETE /api/saved_homes/:id` - delete a saved home
 
 ### `saved_searches`
+* `GET /api/saved_searches/:id` - returns a specific saved search
 * `POST /api/saved_searches` - save a search
 * `DELETE /api/saved_searches/:id` - delete a saved search
 
