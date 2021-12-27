@@ -11,13 +11,17 @@
     * `LoginHeader`
 ## Either:
 * `/top_nav/`
-* `/mywillow/homes`
-  * `/mywillow/homes/for_rent`
+* `/mywillow/homes` (when a user clicks "Buy")
+  * `/mywillow/homes/for_rent` (when a user clicks "Rent)
 ## If logged in:
-* `/mywillow/favorites`
+* `/mywillow/SavedHomes`
+  * loads the `properties` that a user has saved
 * `/mywillow/SavedSearches`
+  * loads the `searches` that a user has saved
 * `/mywillow/account`
+  * loads a user's account data for viewing and editing
 * `/mywillow/renting`
+  * opens up a search box page for just rentals
 
 ## Modals:
 * sign up
