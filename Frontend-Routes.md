@@ -12,7 +12,7 @@
 ## Either:
 * `/top_nav/`
 * `/mywillow/homes` (when a user clicks "Buy")
-  * `/mywillow/homes/for_rent` (when a user clicks "Rent)
+  * `/mywillow/homes/for_rent` (when a user clicks "Rent")
 ## If logged in:
 * `/mywillow/SavedHomes`
   * loads the `properties` that a user has saved
