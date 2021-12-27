@@ -1,6 +1,7 @@
 ## Organization for Frontend Components:
 * Root
   * App
+    * NavTopBar
 
 ## If not logged in:
 * `/`
