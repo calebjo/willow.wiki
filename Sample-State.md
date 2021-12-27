@@ -1,5 +1,5 @@
 # Sample State
-`
+```
 {
     entities: {
         users: {
@@ -16,4 +16,4 @@
         },
     }
 }
-`
+```
