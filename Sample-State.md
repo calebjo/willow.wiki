@@ -78,10 +78,62 @@
             },
         },
         searches: {
+            7: {
+                user_id: 5,
+                for_sale: true,
+                for_rent: false,
+                sold: false,
+                price_min: 300000,
+                price_max: 650000,
+                bedrooms: 3,
+                bathrooms: 2,
+                home_type: "apartment",
+                max_hoa: 500,
+                parking_spots: 1,
+                square_feet: 1450,
+                lot_size: 2000,
+                year_built: 1950,
+                has_basement: true,
+                num_stories: 2,
+            }
+            21: {
+                user_id: 38,
+                for_sale: false,
+                for_rent: true,
+                sold: false,
+                price_min: 1500,
+                price_max: 2500,
+                bedrooms: 2,
+                bathrooms: 1,
+                home_type: "apartment",
+                max_hoa: 500,
+                parking_spots: 1,
+                square_feet: 1100,
+                lot_size: 1100,
+                year_built: 1990,
+                has_basement: false,
+                num_stories: 1,
+            }
         },
         saved_homes: {
+            8: {
+                user_id: 26,
+                property_id: 2
+            }
+            18: {
+                user_id: 26,
+                property_id: 16
+            }
         },
         saved_searches: {
+            4: {
+                user_id: 26,
+                search_id: 7
+            }
+            43: {
+                user_id: 26,
+                search_id: 21
+            }
         },
     }
 }
