@@ -8,7 +8,7 @@
     * `LoginHeader`
 ## Either:
 * `/mywillow/homes`
-  * `/mywillow/homes/rent`
+  * `/mywillow/homes/for_rent`
 ## If logged in:
 * `/mywillow/favorites`
 * `/mywillow/SavedSearches`
