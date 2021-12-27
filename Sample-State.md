@@ -1,4 +1,19 @@
 # Sample State
 `
-ASDASD
+{
+    entities: {
+        users: {
+        },
+        users: {
+        },
+        users: {
+        },
+        users: {
+        },
+        users: {
+        },
+        users: {
+        },
+    }
+}
 `
