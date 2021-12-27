@@ -4,15 +4,13 @@
     entities: {
         users: {
         },
-        users: {
+        properties: {
         },
-        users: {
+        searches: {
         },
-        users: {
+        saved_homes: {
         },
-        users: {
-        },
-        users: {
+        saved_searches: {
         },
     }
 }
