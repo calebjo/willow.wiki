@@ -2,10 +2,10 @@
 * Root
   * App
 
-# If not logged in:
+## If not logged in:
 
-# Either:
+## Either:
 
-# If logged in:
+## If logged in:
 
-# Modals:
+## Modals:
