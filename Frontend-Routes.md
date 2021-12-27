@@ -17,3 +17,5 @@
 * `/mywillow/renting`
 
 ## Modals:
+* sign up
+* sign in
