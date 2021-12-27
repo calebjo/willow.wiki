@@ -2,6 +2,7 @@
 * Root
   * App
     * `NavTopBar`
+      * `NavLinks`
 
 ## If not logged in:
 * `/`
