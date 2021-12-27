@@ -27,11 +27,6 @@
 * `POST /api/saved_homes` - save a home
 * `DELETE /api/saved_homes/:id` - delete a saved home
 
-### `saved_searches`
-* `GET /api/saved_searches/:id` - returns a specific saved search
-* `POST /api/saved_searches` - save a search
-* `DELETE /api/saved_searches/:id` - delete a saved search
-
 ### `session`
 * `POST /api/session` - new session (log in)
 * `DELETE /api/session` - delete session (log out)
