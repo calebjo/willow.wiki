@@ -6,21 +6,21 @@
             5: {
                 id: 5,
                 email: "janedoe@monkey.com",
-                screen_name: "jane2312",
+                screenName: "jane2312",
                 name: "Jane Doe",
                 joined: "March 2020"
             },
             26: {
                 id: 26,
                 email: "bobdole@yahoot.com",
-                screen_name: "dole1960",
+                screenName: "dole1960",
                 name: "Bob Dole",
                 joined: "October 2021"
             },
             38: {
                 id: 38,
                 email: "shleb@bep.com",
-                screen_name: "lgator12",
+                screenName: "lgator12",
                 name: "Luis Gutierrez",
                 joined: "November 2019"
             }
@@ -28,111 +28,111 @@
         properties: {
             2: {
                 id: 2,
-                user_id: 38,
+                userId: 38,
                 address: "4321 Mulberry Ln, Austin TX 12345",
                 price: 650000,
                 bedrooms: 3,
                 bathrooms: 2,
-                square_feet: 1450,
-                lot_size: 3570,
-                year_built: 1989,
+                squareFeet: 1450,
+                lotSize: 3570,
+                yearBuilt: 1989,
                 type: "house",
-                has_basement: true,
-                num_stories: 2,
-                parking_spots: 3,
+                hasBasement: true,
+                numStories: 2,
+                parkingSpots: 3,
                 heating: "Contact Manager",
                 cooling: "Contact Manager",
-                hoa_fee: 0,
-                for_sale: true,
-                for_rent: false,
-                agent_listing: false,
+                hoaFee: 0,
+                forSale: true,
+                forRent: false,
+                agentListing: false,
                 description: "An enchanting getaway just 10 minutes away from heart of Downtown Austin.",
                 saved: false,
                 saves: 12,
-                time_on_willow: "40 days"
+                timeOnWillow: "40 days"
             },
             16: {
                 id: 16,
-                user_id: 26,
+                userId: 26,
                 address: "6 Richguy Pl, San Francisco CA 96969",
                 price: 31500000,
                 bedrooms: 7,
                 bathrooms: 5,
-                square_feet: 2160,
-                lot_size: 2540,
-                year_built: 1912,
+                squareFeet: 2160,
+                lotSize: 2540,
+                yearBuilt: 1912,
                 type: "house",
-                has_basement: true,
-                num_stories: 4,
-                parking_spots: 4,
+                hasBasement: true,
+                numStories: 4,
+                parkingSpots: 4,
                 heating: "Contact Manager",
                 cooling: "Contact Manager",
-                hoa_fee: 1500,
-                for_sale: true,
-                for_rent: false,
-                agent_listing: true,
+                hoaFee: 1500,
+                forSale: true,
+                forRent: false,
+                agentListing: true,
                 description: "Possible the worst deal in real estate history!",
                 saved: true,
                 saves: 304,
-                time_on_willow: "12 days"
+                timeOnWillow: "12 days"
             },
         },
         searches: {
             7: {
-                user_id: 5,
-                for_sale: true,
-                for_rent: false,
+                userId: 5,
+                forSale: true,
+                forRent: false,
                 sold: false,
-                price_min: 300000,
-                price_max: 650000,
+                priceMin: 300000,
+                priceMax: 650000,
                 bedrooms: 3,
                 bathrooms: 2,
-                home_type: "apartment",
-                max_hoa: 500,
-                parking_spots: 1,
-                square_feet: 1450,
-                lot_size: 2000,
-                year_built: 1950,
-                has_basement: true,
-                num_stories: 2,
+                homeType: "apartment",
+                maxHoa: 500,
+                parkingSpots: 1,
+                squareFeet: 1450,
+                lotSize: 2000,
+                yearBuilt: 1950,
+                hasBasement: true,
+                numStories: 2,
             }
             21: {
-                user_id: 38,
-                for_sale: false,
-                for_rent: true,
+                userId: 38,
+                forSale: false,
+                forRent: true,
                 sold: false,
-                price_min: 1500,
-                price_max: 2500,
+                priceMin: 1500,
+                priceMax: 2500,
                 bedrooms: 2,
                 bathrooms: 1,
-                home_type: "apartment",
-                max_hoa: 500,
-                parking_spots: 1,
-                square_feet: 1100,
-                lot_size: 1100,
-                year_built: 1990,
-                has_basement: false,
-                num_stories: 1,
+                homeType: "apartment",
+                maxHoa: 500,
+                parkingSpots: 1,
+                squareFeet: 1100,
+                lotSize: 1100,
+                yearBuilt: 1990,
+                hasBasement: false,
+                numStories: 1,
             }
         },
-        saved_homes: {
+        savedHomes: {
             8: {
-                user_id: 26,
-                property_id: 2
+                userId: 26,
+                propertyId: 2
             }
             18: {
-                user_id: 26,
-                property_id: 16
+                userId: 26,
+                propertyId: 16
             }
         },
-        saved_searches: {
+        savedSearches: {
             4: {
-                user_id: 26,
-                search_id: 7
+                userId: 26,
+                searchId: 7
             }
             43: {
-                user_id: 26,
-                search_id: 21
+                userId: 26,
+                searchId: 21
             }
         },
     }
