@@ -12,5 +12,6 @@
 * `/mywillow/favorites`
 * `/mywillow/SavedSearches`
 * `/mywillow/account`
+* `/mywillow/renting`
 
 ## Modals:
