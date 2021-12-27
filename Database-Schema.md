@@ -91,19 +91,3 @@
 * index on `[:user_id, :property_id], unique: true`
 * `belongs_to user`
 * `belongs_to property`
-
-## `saved_searches`
-| column name | data type | details |
-|---|---|---|
-| `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign key|
-| `search_id` | string | not null, indexed, foreign key|
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-* `user_id` references `users`
-* index on `user_id`
-* `search_id` references `searches`
-* index on `search_id`
-* index on `[:user_id, :search_id], unique: true`
-* `belongs_to user`
-* `belongs_to search`
