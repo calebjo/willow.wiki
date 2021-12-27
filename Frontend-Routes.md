@@ -9,5 +9,8 @@
 ## Either:
 
 ## If logged in:
+* `/mywillow/favorites`
+* `/mywillow/SavedSearches`
+* `/mywillow/account`
 
 ## Modals:
