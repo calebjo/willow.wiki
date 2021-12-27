@@ -3,7 +3,9 @@
   * App
 
 ## If not logged in:
-
+* `/`
+  * `SplashContent`
+    * `LoginHeader`
 ## Either:
 
 ## If logged in:
