@@ -7,7 +7,8 @@
   * `SplashContent`
     * `LoginHeader`
 ## Either:
-
+* `/mywillow/homes`
+  * `/mywillow/homes/rent`
 ## If logged in:
 * `/mywillow/favorites`
 * `/mywillow/SavedSearches`
