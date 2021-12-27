@@ -125,16 +125,6 @@
                 propertyId: 16
             }
         },
-        savedSearches: {
-            4: {
-                userId: 26,
-                searchId: 7
-            }
-            43: {
-                userId: 26,
-                searchId: 21
-            }
-        },
     }
     ui: {
         loading: false,
