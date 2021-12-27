@@ -3,6 +3,7 @@
   * App
     * `NavTopBar`
       * `NavLinks`
+      * `UserIcon`
 
 ## If not logged in:
 * `/`
