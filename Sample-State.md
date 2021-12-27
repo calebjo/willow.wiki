@@ -136,5 +136,17 @@
             }
         },
     }
+    ui: {
+        loading: false,
+        modal: false
+    }
+    session: {
+        currentUserId: 26,
+        currentSaves: [2, 16]
+    }
+    errors: {
+        login: ["Sorry, it looks like there was an error."],
+        search: ["Field must not be empty"]
+    }
 }
 ```
