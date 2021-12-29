@@ -4,6 +4,7 @@
     * `NavTopBar`
       * `NavLinks`
       * `UserIcon`
+    * `Footer`
 
 ## If not logged in:
 * `/`
