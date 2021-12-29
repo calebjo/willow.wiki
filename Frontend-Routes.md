@@ -14,12 +14,15 @@
 * `/mywillow/homes` (when a user clicks "Buy", searches for properties for sale)
   * `/mywillow/homes/for_rent` (when a user clicks "Rent", searches for properties for rent)
   * `SearchOptionsBar`
-    * `SearchBarSmall`
+    * `SearchBar`
     * `SearchOptions`
+  * `Map`
+  * `PropertiesIndex`
+    * `PropertiesIndexItem`
 ## If logged in:
 * `/mywillow/SavedHomes`
   * loads the `properties` that a user has saved
-* `/mywillow/SavedSearches`
+* `/mywillow/searches`
   * loads the `searches` that a user has saved
 * `/mywillow/account`
   * loads a user's account data for viewing and editing
