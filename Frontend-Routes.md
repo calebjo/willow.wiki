@@ -22,13 +22,13 @@
     * `PropertiesIndexItem`
 ## If logged in:
 * `/mywillow/SavedHomes` (loads the `properties` that a user has saved)
-  * PropertiesIndex
+  * `PropertiesIndex`
 * `/mywillow/searches` (loads the `searches` that a user has saved)
-  * SearchesIndex
+  * `SearchesIndex`
 * `/mywillow/account` (loads a user's account data for viewing and editing)
-  * AccountSettingTab
+  * `AccountSettingTab`
 * `/mywillow/renting` (opens up a search box page for just rentals)
-  * PropertiesIndex (only rental properties)
+  * `PropertiesIndex` (only rental properties)
 
 ## Modals:
 * sign up
