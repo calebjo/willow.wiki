@@ -11,7 +11,6 @@
   * `SplashContent`
     * `LoginHeader`
 ## Either:
-* `/top_nav/`
 * `/mywillow/homes` (when a user clicks "Buy", searches for properties for sale)
   * `/mywillow/homes/for_rent` (when a user clicks "Rent", searches for properties for rent)
   * `SearchOptionsBar`
