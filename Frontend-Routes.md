@@ -21,14 +21,14 @@
   * `PropertiesIndex`
     * `PropertiesIndexItem`
 ## If logged in:
-* `/mywillow/SavedHomes`
-  * loads the `properties` that a user has saved
-* `/mywillow/searches`
-  * loads the `searches` that a user has saved
-* `/mywillow/account`
-  * loads a user's account data for viewing and editing
-* `/mywillow/renting`
-  * opens up a search box page for just rentals
+* `/mywillow/SavedHomes` (loads the `properties` that a user has saved)
+  * 
+* `/mywillow/searches` (loads the `searches` that a user has saved)
+  * 
+* `/mywillow/account` (loads a user's account data for viewing and editing)
+  * 
+* `/mywillow/renting` (opens up a search box page for just rentals)
+  *
 
 ## Modals:
 * sign up
