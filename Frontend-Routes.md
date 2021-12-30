@@ -3,14 +3,14 @@
   * App
     * `NavTop`
       * _Links and logo here, not components_
-      * `UserIcon`
+      * `UserInfo`
     * `MainSplashContent`
       * `SearchBar`
       * `LinkCard`
     * `Footer`
 
 ## If not logged in:
-* The `UserIcon` in `NavTopBar` will be replaced by a sign in button.
+* The `UserInfo` in `NavTopBar` will be replaced by a sign in link (same component).
 
 ## Either:
 * `/mywillow/homes` (when a user clicks "Buy", searches for properties for sale)
