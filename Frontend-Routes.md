@@ -20,7 +20,7 @@
   * `Map`
   * `PropertiesIndex`
     * `PropertiesIndexItem`
-* _NOTE: The components displayed are identical between /mywillow/homes and /mywillow/homes/for_rent. /for_rent will only affect the search._
+* _NOTE: The components displayed are identical between /mywillow/homes and /mywillow/homes/for_rent. The /for_rent route will only affect the search._
 ## If logged in:
 * `/mywillow/SavedHomes` (loads the `properties` that a user has saved)
   * `PropertiesIndex`
