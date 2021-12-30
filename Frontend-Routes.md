@@ -1,10 +1,12 @@
 ## Organization for Frontend Components:
 * Root
   * App
-    * `NavTopBar`
+    * `NavTop`
       * _Links and logo here, not components_
       * `UserIcon`
     * `MainSplashContent`
+      * `SearchBar`
+      * `LinkCard`
     * `Footer`
 
 ## If not logged in:
