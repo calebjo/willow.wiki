@@ -4,8 +4,9 @@
     * `NavTop`
       * _Links and logo here, not components_
       * `UserInfo`
-    * `MainSplashContent`
-      * `SearchBar`
+    * `SplashContent`
+      * `SplashSearch`
+        * `SearchBar`
       * `LinkCard`
     * `Footer`
 
