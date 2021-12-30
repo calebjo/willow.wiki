@@ -23,7 +23,7 @@
 ## If logged in:
 * `/mywillow/SavedHomes` (loads the `properties` that a user has saved)
   * `PropertiesIndex` _(different class name than map for different styling)_
-    *`PropertiesIndexItem`
+    * `PropertiesIndexItem`
 * `/mywillow/searches` (loads the `searches` that a user has saved)
   * `SearchesIndex`
 * `/mywillow/account` (loads a user's account data for viewing and editing)
