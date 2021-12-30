@@ -4,12 +4,12 @@
     * `NavTopBar`
       * `NavLinks`
       * `UserIcon`
+    * `MainSplashContent`
     * `Footer`
 
 ## If not logged in:
-* `/`
-  * `SplashContent`
-    * `LoginHeader`
+* The `UserIcon` in `NavTopBar` will be replaced by a sign in button.
+
 ## Either:
 * `/mywillow/homes` (when a user clicks "Buy", searches for properties for sale)
   * `/mywillow/homes/for_rent` (when a user clicks "Rent", searches for properties for rent)
