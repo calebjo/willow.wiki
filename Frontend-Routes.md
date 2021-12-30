@@ -2,7 +2,7 @@
 * Root
   * App
     * `NavTopBar`
-      * `NavLinks`
+      * _Links and logo here, not components_
       * `UserIcon`
     * `MainSplashContent`
     * `Footer`
