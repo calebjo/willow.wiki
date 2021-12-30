@@ -23,7 +23,7 @@
 * _NOTE: The components displayed are identical between /mywillow/homes and /mywillow/homes/for_rent. The /for_rent route will only affect the search._
 ## If logged in:
 * `/mywillow/SavedHomes` (loads the `properties` that a user has saved)
-  * `PropertiesIndex`
+  * `PropertiesIndex` _(different class name than map for different styling)_
 * `/mywillow/searches` (loads the `searches` that a user has saved)
   * `SearchesIndex`
 * `/mywillow/account` (loads a user's account data for viewing and editing)
