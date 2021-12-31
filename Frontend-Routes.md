@@ -1,7 +1,7 @@
 ## Organization for Frontend Components:
 * Root
   * App
-    * `NavTop`
+    * `TopNav`
       * _Links and logo here, not components_
       * `UserInfo`
     * `SplashContent`
@@ -11,7 +11,7 @@
     * `Footer`
 
 ## If not logged in:
-* The `UserInfo` in `NavTopBar` will be replaced by a sign in link (same component).
+* The `UserInfo` in `TopNav` will be replaced by a sign in link (same component).
 
 ## Either:
 * `/mywillow/homes` (when a user clicks "Buy", searches for properties for sale)
