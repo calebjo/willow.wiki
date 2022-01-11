@@ -19,7 +19,7 @@ Willow is a clone of Zillow -- a website where users can view a map with differe
 * Set up the format of the map page to be filled with various property listings on the right panel.
 * Users should be able to move the map around and display different properties based on search filters.
 ### 6. User Profile/Account Pages (1/12/22) _**3 days**_
-* Users should be able to edit their information and see information about themselves in their profile.
+* Users should be able to see information about themselves in their profile.
 * Users should also be able to edit account information like passwords and profile pictures.
 * When viewing a property listing, a user should be able to save the home to their profile (saved homes).
 * When making a detailed search, a user can save the search to their profile (saved searches).
