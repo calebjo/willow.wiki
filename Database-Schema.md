@@ -74,7 +74,7 @@
 * `user_id` references `users`
 * index on `user_id`
 * `belongs_to user`
-* NOTE: In general, saved searches can have many null columns because searches can be broad.
+* _NOTE: In general, saved searches can have many null columns because searches can be broad._
 
 ## `saved_homes`
 | column name | data type | details |
