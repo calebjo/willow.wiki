@@ -74,6 +74,7 @@
 * `user_id` references `users`
 * index on `user_id`
 * `belongs_to user`
+* Searches correspond to the filters in state when a search is saved.
 * _NOTE: In general, saved searches can have many null columns because searches can be broad._
 
 ## `saved_homes`
