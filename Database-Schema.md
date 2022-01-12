@@ -53,27 +53,28 @@
 | column name | data type | details |
 |---|---|---|
 | `id` | integer | not null, primary key |
-| `user_id` | string | not null, indexed, foreign_key |
-| `for_sale` | boolean | not null |
-| `for_rent` | boolean | not null |
-| `sold` | boolean | not null |
-| `price_min` | integer | not null |
-| `price_max` | integer | not null |
-| `bedrooms` | integer | not null |
-| `bathrooms` | integer | not null |
-| `home_type` | string | not null |
-| `max_hoa` | integer | not null |
-| `parking_spots` | integer | not null |
-| `square_feet` | integer | not null |
-| `lot_size` | integer | not null |
-| `year_built` | integer | not null |
-| `has_basement` | boolean | not null |
-| `num_stories` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `user_id` | integer | not null, indexed, foreign_key |
+| `for_sale` | boolean |  |
+| `for_rent` | boolean |  |
+| `sold` | boolean |  |
+| `price_min` | integer |  |
+| `price_max` | integer |  |
+| `bedrooms` | integer |  |
+| `bathrooms` | integer |  |
+| `home_type` | string |  |
+| `max_hoa` | integer |  |
+| `parking_spots` | integer |  |
+| `square_feet` | integer |  |
+| `lot_size` | integer |  |
+| `year_built` | integer |  |
+| `has_basement` | boolean |  |
+| `num_stories` | integer |  |
+| `created_at` | datetime |  |
+| `updated_at` | datetime |  |
 * `user_id` references `users`
 * index on `user_id`
 * `belongs_to user`
+* NOTE: In general, saved searches can have many null columns because searches can be broad.
 
 ## `saved_homes`
 | column name | data type | details |
